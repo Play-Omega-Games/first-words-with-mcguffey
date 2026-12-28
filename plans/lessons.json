@@ -1,0 +1,1479 @@
+{
+ "meta": {
+  "plan": "First Words with McGuffey",
+  "shelf": "Little Shelf",
+  "ages": "4 to 7",
+  "length": "about 5 minutes a lesson, a few days a week",
+  "lessons": 36,
+  "bands": {
+   "letters": 12,
+   "first_words": 12,
+   "short_sentences": 12
+  },
+  "band_names": {
+   "letters": "Letters",
+   "first_words": "First words",
+   "short_sentences": "Short sentences"
+  },
+  "orders": {
+   "letters": [
+    "fw-01",
+    "fw-02",
+    "fw-03",
+    "fw-04",
+    "fw-05",
+    "fw-06",
+    "fw-07",
+    "fw-08",
+    "fw-09",
+    "fw-10",
+    "fw-11",
+    "fw-12",
+    "fw-13",
+    "fw-14",
+    "fw-15",
+    "fw-16",
+    "fw-17",
+    "fw-18",
+    "fw-19",
+    "fw-20",
+    "fw-21",
+    "fw-22",
+    "fw-23",
+    "fw-24",
+    "fw-25",
+    "fw-26",
+    "fw-27",
+    "fw-28",
+    "fw-29",
+    "fw-30",
+    "fw-31",
+    "fw-32",
+    "fw-33",
+    "fw-34",
+    "fw-35",
+    "fw-36"
+   ],
+   "first_words": [
+    "fw-13",
+    "fw-14",
+    "fw-15",
+    "fw-16",
+    "fw-17",
+    "fw-18",
+    "fw-19",
+    "fw-20",
+    "fw-21",
+    "fw-22",
+    "fw-23",
+    "fw-24",
+    "fw-25",
+    "fw-26",
+    "fw-27",
+    "fw-28",
+    "fw-29",
+    "fw-30",
+    "fw-31",
+    "fw-32",
+    "fw-33",
+    "fw-34",
+    "fw-35",
+    "fw-36",
+    "fw-01",
+    "fw-02",
+    "fw-03",
+    "fw-04",
+    "fw-05",
+    "fw-06",
+    "fw-07",
+    "fw-08",
+    "fw-09",
+    "fw-10",
+    "fw-11",
+    "fw-12"
+   ],
+   "short_sentences": [
+    "fw-25",
+    "fw-26",
+    "fw-27",
+    "fw-28",
+    "fw-29",
+    "fw-30",
+    "fw-31",
+    "fw-32",
+    "fw-33",
+    "fw-34",
+    "fw-35",
+    "fw-36",
+    "fw-01",
+    "fw-02",
+    "fw-03",
+    "fw-04",
+    "fw-05",
+    "fw-06",
+    "fw-07",
+    "fw-08",
+    "fw-09",
+    "fw-10",
+    "fw-11",
+    "fw-12",
+    "fw-13",
+    "fw-14",
+    "fw-15",
+    "fw-16",
+    "fw-17",
+    "fw-18",
+    "fw-19",
+    "fw-20",
+    "fw-21",
+    "fw-22",
+    "fw-23",
+    "fw-24"
+   ]
+  },
+  "order_note": "The reading level picks the order. Letters starts at lesson 1 and goes straight through. First words starts at the first words band, then the short sentences, then the letters band as review. Short sentences starts at the short sentences band, then reviews the letters and first words bands.",
+  "usual": "Age 5; First words; 3 days (Mon, Wed, Fri); Morning, 9:00 AM; Today",
+  "sources": "Lesson sentences word for word from McGuffey's Eclectic Primer, Revised Edition, and McGuffey's First Eclectic Reader, Revised Edition (1879 to 1881), public domain in the United States. New-word notes, tips and word games by Omega Games.",
+  "sources_detail": [
+   {
+    "key": "primer",
+    "title": "McGuffey's Eclectic Primer, Revised Edition",
+    "gutenberg": 14642,
+    "file": "pg14642.txt",
+    "page": "https://www.gutenberg.org/ebooks/14642",
+    "text_url": "https://www.gutenberg.org/cache/epub/14642/pg14642.txt",
+    "rights": "Public domain in the USA."
+   },
+   {
+    "key": "reader",
+    "title": "McGuffey's First Eclectic Reader, Revised Edition",
+    "gutenberg": 14640,
+    "file": "pg14640.txt",
+    "page": "https://www.gutenberg.org/ebooks/14640",
+    "text_url": "https://www.gutenberg.org/cache/epub/14640/pg14640.txt",
+    "rights": "Public domain in the USA."
+   }
+  ],
+  "skipped_note": "Some lines in the older lessons were left out on purpose (chasing and hurting, danger, teasing about a body, religious teaching). They are listed with reasons in data/skipped.json. No McGuffey sentence was rewritten.",
+  "next_shelf": {
+   "heading": "When you're ready for the next shelf",
+   "picks": [
+    {
+     "name": "Count With Me",
+     "why": "Five-minute counting, shapes and pattern games for ages 3 to 6.",
+     "url": "https://x.ai/bot/YaqyI5vdwA6R2ZatjcUV0"
+    },
+    {
+     "name": "Sing-Along Song of the Week",
+     "why": "A song a week to sing together, a verse at a time.",
+     "url": "https://x.ai/bot/-t7cC7t0wsARfhI8ZAKk3"
+    },
+    {
+     "name": "Story of America",
+     "why": "Short stories from American history for ages 6 to 12.",
+     "url": "https://x.ai/bot/xkJs5oOBYvS1yMpIlFvwa"
+    }
+   ]
+  },
+  "contact": "Questions or ideas? Contact Omega Games at john@playomega.games.",
+  "license": "McGuffey sentences are public domain in the US. Notes, tips and word games by Omega Games, CC0 1.0."
+ },
+ "lessons": [
+  {
+   "id": "fw-01",
+   "number": 1,
+   "band": "letters",
+   "new_words": [
+    {
+     "word": "cat",
+     "sound_hint": "c says /k/, a says the short a as in apple, t says /t/"
+    },
+    {
+     "word": "rat",
+     "sound_hint": "r says /r/, a says the short a, t says /t/"
+    }
+   ],
+   "sentence": "A cat and a rat.",
+   "source": {
+    "book": "McGuffey's Eclectic Primer, Revised Edition",
+    "gutenberg": 14642,
+    "lesson": "Lesson 1",
+    "page": "https://www.gutenberg.org/ebooks/14642",
+    "text_url": "https://www.gutenberg.org/cache/epub/14642/pg14642.txt",
+    "verified": "found word for word in the named lesson"
+   },
+   "grown_up_tip": "Point to each word as you read it, then let your child point to cat and rat.",
+   "word_game": {
+    "name": "Letter hunt",
+    "steps": [
+     "Say the letter c.",
+     "Ask your child to find c in cat and in the sentence.",
+     "Do the same with r in rat."
+    ]
+   },
+   "minutes": 5
+  },
+  {
+   "id": "fw-02",
+   "number": 2,
+   "band": "letters",
+   "new_words": [
+    {
+     "word": "Ann",
+     "sound_hint": "A is a capital letter here because Ann is a name"
+    },
+    {
+     "word": "has",
+     "sound_hint": "h says /h/, a says the short a, s says /s/"
+    }
+   ],
+   "sentence": "Ann has a cat.",
+   "source": {
+    "book": "McGuffey's Eclectic Primer, Revised Edition",
+    "gutenberg": 14642,
+    "lesson": "Lesson II",
+    "page": "https://www.gutenberg.org/ebooks/14642",
+    "text_url": "https://www.gutenberg.org/cache/epub/14642/pg14642.txt",
+    "verified": "found word for word in the named lesson"
+   },
+   "grown_up_tip": "Names start with a capital letter. Point to the big A in Ann.",
+   "word_game": {
+    "name": "Capital letter spot",
+    "steps": [
+     "Write Ann with a big A.",
+     "Ask which letter is the capital.",
+     "Find the other capital letter at the start of the sentence."
+    ]
+   },
+   "minutes": 5
+  },
+  {
+   "id": "fw-03",
+   "number": 3,
+   "band": "letters",
+   "new_words": [
+    {
+     "word": "fan",
+     "sound_hint": "f says /f/, a says the short a, n says /n/"
+    },
+    {
+     "word": "has",
+     "sound_hint": "h says /h/, a says the short a, s says /s/"
+    }
+   ],
+   "sentence": "Ann has a fan.",
+   "source": {
+    "book": "McGuffey's Eclectic Primer, Revised Edition",
+    "gutenberg": 14642,
+    "lesson": "Lesson III",
+    "page": "https://www.gutenberg.org/ebooks/14642",
+    "text_url": "https://www.gutenberg.org/cache/epub/14642/pg14642.txt",
+    "verified": "found word for word in the named lesson"
+   },
+   "grown_up_tip": "Stretch the sounds slowly, fff-aaa-nnn, then say fan.",
+   "word_game": {
+    "name": "Stretch and say",
+    "steps": [
+     "Stretch fan into its three sounds.",
+     "Your child says the sounds back.",
+     "Then say the whole word together."
+    ]
+   },
+   "minutes": 5
+  },
+  {
+   "id": "fw-04",
+   "number": 4,
+   "band": "letters",
+   "new_words": [
+    {
+     "word": "Nat",
+     "sound_hint": "N is a capital letter because Nat is a name"
+    },
+    {
+     "word": "hat",
+     "sound_hint": "h says /h/, a says the short a, t says /t/"
+    }
+   ],
+   "sentence": "Nat has a hat.",
+   "source": {
+    "book": "McGuffey's Eclectic Primer, Revised Edition",
+    "gutenberg": 14642,
+    "lesson": "Lesson III",
+    "page": "https://www.gutenberg.org/ebooks/14642",
+    "text_url": "https://www.gutenberg.org/cache/epub/14642/pg14642.txt",
+    "verified": "found word for word in the named lesson"
+   },
+   "grown_up_tip": "Nat, hat and cat all end in at. Let your child hear the rhyme.",
+   "word_game": {
+    "name": "Rhyme twins",
+    "steps": [
+     "Say Nat and hat.",
+     "Ask if they rhyme.",
+     "Ask your child to name one more word that rhymes, like cat or rat."
+    ]
+   },
+   "minutes": 5
+  },
+  {
+   "id": "fw-05",
+   "number": 5,
+   "band": "letters",
+   "new_words": [
+    {
+     "word": "can",
+     "sound_hint": "c says /k/, a says the short a, n says /n/"
+    },
+    {
+     "word": "fan",
+     "sound_hint": "f says /f/, a says the short a, n says /n/"
+    }
+   ],
+   "sentence": "Ann can fan Nat.",
+   "source": {
+    "book": "McGuffey's Eclectic Primer, Revised Edition",
+    "gutenberg": 14642,
+    "lesson": "Lesson III",
+    "page": "https://www.gutenberg.org/ebooks/14642",
+    "text_url": "https://www.gutenberg.org/cache/epub/14642/pg14642.txt",
+    "verified": "found word for word in the named lesson"
+   },
+   "grown_up_tip": "Read the sentence once yourself, then read it again with your child.",
+   "word_game": {
+    "name": "Change the first sound",
+    "steps": [
+     "Say can.",
+     "Change the c to f and ask what word you get.",
+     "Check it: fan."
+    ]
+   },
+   "minutes": 5
+  },
+  {
+   "id": "fw-06",
+   "number": 6,
+   "band": "letters",
+   "new_words": [
+    {
+     "word": "man",
+     "sound_hint": "m says /m/, a says the short a, n says /n/"
+    },
+    {
+     "word": "lad",
+     "sound_hint": "l says /l/, a says the short a, d says /d/"
+    }
+   ],
+   "sentence": "A man and a lad.",
+   "source": {
+    "book": "McGuffey's Eclectic Primer, Revised Edition",
+    "gutenberg": 14642,
+    "lesson": "Lesson IV",
+    "page": "https://www.gutenberg.org/ebooks/14642",
+    "text_url": "https://www.gutenberg.org/cache/epub/14642/pg14642.txt",
+    "verified": "found word for word in the named lesson"
+   },
+   "grown_up_tip": "Clap once for each sound: m, a, n is three claps.",
+   "word_game": {
+    "name": "Clap the sounds",
+    "steps": [
+     "Say man slowly.",
+     "Clap once for each sound.",
+     "Do the same with lad."
+    ]
+   },
+   "minutes": 5
+  },
+  {
+   "id": "fw-07",
+   "number": 7,
+   "band": "letters",
+   "new_words": [
+    {
+     "word": "the",
+     "sound_hint": "th says /th/, e is a soft sound here; the is a word to know by sight"
+    },
+    {
+     "word": "cap",
+     "sound_hint": "c says /k/, a says the short a, p says /p/"
+    }
+   ],
+   "sentence": "The lad has a cap.",
+   "source": {
+    "book": "McGuffey's Eclectic Primer, Revised Edition",
+    "gutenberg": 14642,
+    "lesson": "Lesson IV",
+    "page": "https://www.gutenberg.org/ebooks/14642",
+    "text_url": "https://www.gutenberg.org/cache/epub/14642/pg14642.txt",
+    "verified": "found word for word in the named lesson"
+   },
+   "grown_up_tip": "The is a sight word. Read it as a whole word instead of sounding it out.",
+   "word_game": {
+    "name": "Sight word spot",
+    "steps": [
+     "Ask your child to find the in the sentence.",
+     "Read the whole sentence together.",
+     "Find the again in the next lesson that uses it."
+    ]
+   },
+   "minutes": 5
+  },
+  {
+   "id": "fw-08",
+   "number": 8,
+   "band": "letters",
+   "new_words": [
+    {
+     "word": "dog",
+     "sound_hint": "d says /d/, o says the short o as in octopus, g says /g/"
+    },
+    {
+     "word": "ran",
+     "sound_hint": "r says /r/, a says the short a, n says /n/"
+    }
+   ],
+   "sentence": "The dog ran.",
+   "source": {
+    "book": "McGuffey's First Eclectic Reader, Revised Edition",
+    "gutenberg": 14640,
+    "lesson": "Lesson I",
+    "page": "https://www.gutenberg.org/ebooks/14640",
+    "text_url": "https://www.gutenberg.org/cache/epub/14640/pg14640.txt",
+    "verified": "found word for word in the named lesson"
+   },
+   "grown_up_tip": "Let your child trace the letters of dog in the air while saying the sounds.",
+   "word_game": {
+    "name": "Air writing",
+    "steps": [
+     "Say dog.",
+     "Write d, o and g in the air together.",
+     "Say the whole word."
+    ]
+   },
+   "minutes": 5
+  },
+  {
+   "id": "fw-09",
+   "number": 9,
+   "band": "letters",
+   "new_words": [
+    {
+     "word": "mat",
+     "sound_hint": "m says /m/, a says the short a, t says /t/"
+    },
+    {
+     "word": "on",
+     "sound_hint": "o says the short o, n says /n/"
+    },
+    {
+     "word": "is",
+     "sound_hint": "i says the short i as in igloo, s says /s/"
+    }
+   ],
+   "sentence": "The cat is on the mat.",
+   "source": {
+    "book": "McGuffey's First Eclectic Reader, Revised Edition",
+    "gutenberg": 14640,
+    "lesson": "Lesson II",
+    "page": "https://www.gutenberg.org/ebooks/14640",
+    "text_url": "https://www.gutenberg.org/cache/epub/14640/pg14640.txt",
+    "verified": "found word for word in the named lesson"
+   },
+   "grown_up_tip": "Three new words today. Take them one at a time.",
+   "word_game": {
+    "name": "Word match",
+    "steps": [
+     "Say mat.",
+     "Ask your child to point to mat in the sentence.",
+     "Do the same with on and is."
+    ]
+   },
+   "minutes": 5
+  },
+  {
+   "id": "fw-10",
+   "number": 10,
+   "band": "letters",
+   "new_words": [
+    {
+     "word": "pen",
+     "sound_hint": "p says /p/, e says the short e as in egg, n says /n/"
+    },
+    {
+     "word": "man",
+     "sound_hint": "m says /m/, a says the short a, n says /n/"
+    }
+   ],
+   "sentence": "The man has a pen.",
+   "source": {
+    "book": "McGuffey's First Eclectic Reader, Revised Edition",
+    "gutenberg": 14640,
+    "lesson": "Lesson III",
+    "page": "https://www.gutenberg.org/ebooks/14640",
+    "text_url": "https://www.gutenberg.org/cache/epub/14640/pg14640.txt",
+    "verified": "found word for word in the named lesson"
+   },
+   "grown_up_tip": "Pen and man both end in n. Point to the last letter of each.",
+   "word_game": {
+    "name": "Last letter",
+    "steps": [
+     "Ask what letter pen ends with.",
+     "Ask what letter man ends with.",
+     "Say another word that ends in n, like fan."
+    ]
+   },
+   "minutes": 5
+  },
+  {
+   "id": "fw-11",
+   "number": 11,
+   "band": "letters",
+   "new_words": [
+    {
+     "word": "fat",
+     "sound_hint": "f says /f/, a says the short a, t says /t/"
+    },
+    {
+     "word": "dog",
+     "sound_hint": "d says /d/, o says the short o, g says /g/"
+    }
+   ],
+   "sentence": "The lad has a fat dog.",
+   "source": {
+    "book": "McGuffey's Eclectic Primer, Revised Edition",
+    "gutenberg": 14642,
+    "lesson": "Lesson VI",
+    "page": "https://www.gutenberg.org/ebooks/14642",
+    "text_url": "https://www.gutenberg.org/cache/epub/14642/pg14642.txt",
+    "verified": "found word for word in the named lesson"
+   },
+   "grown_up_tip": "If a word is tricky, sound it out together and then read the sentence.",
+   "word_game": {
+    "name": "Sound swap",
+    "steps": [
+     "Say fat.",
+     "Change the f to c and ask what word you get.",
+     "Check it: cat."
+    ]
+   },
+   "minutes": 5
+  },
+  {
+   "id": "fw-12",
+   "number": 12,
+   "band": "letters",
+   "new_words": [
+    {
+     "word": "frog",
+     "sound_hint": "f and r blend together, o says the short o, g says /g/"
+    },
+    {
+     "word": "log",
+     "sound_hint": "l says /l/, o says the short o, g says /g/"
+    },
+    {
+     "word": "see",
+     "sound_hint": "s says /s/, ee says the long e"
+    }
+   ],
+   "sentence": "See the frog on a log.",
+   "source": {
+    "book": "McGuffey's Eclectic Primer, Revised Edition",
+    "gutenberg": 14642,
+    "lesson": "Lesson VII",
+    "page": "https://www.gutenberg.org/ebooks/14642",
+    "text_url": "https://www.gutenberg.org/cache/epub/14642/pg14642.txt",
+    "verified": "found word for word in the named lesson"
+   },
+   "grown_up_tip": "Frog and log rhyme. Say them and let your child finish the rhyme.",
+   "word_game": {
+    "name": "Rhyme time",
+    "steps": [
+     "Say frog.",
+     "Ask your child to say the word in the sentence that rhymes with it.",
+     "Check it: log."
+    ]
+   },
+   "minutes": 5
+  },
+  {
+   "id": "fw-13",
+   "number": 13,
+   "band": "first_words",
+   "new_words": [
+    {
+     "word": "stand",
+     "sound_hint": "s, t blend, a says the short a, n and d blend"
+    },
+    {
+     "word": "mat",
+     "sound_hint": "m says /m/, a says the short a, t says /t/"
+    }
+   ],
+   "sentence": "The mat is on the stand.",
+   "source": {
+    "book": "McGuffey's Eclectic Primer, Revised Edition",
+    "gutenberg": 14642,
+    "lesson": "Lesson VIII",
+    "page": "https://www.gutenberg.org/ebooks/14642",
+    "text_url": "https://www.gutenberg.org/cache/epub/14642/pg14642.txt",
+    "verified": "found word for word in the named lesson"
+   },
+   "grown_up_tip": "Stand has blends at both ends. Say it slowly, then faster.",
+   "word_game": {
+    "name": "Slow and fast",
+    "steps": [
+     "Say stand very slowly.",
+     "Say it at talking speed.",
+     "Ask your child to do the same."
+    ]
+   },
+   "minutes": 5
+  },
+  {
+   "id": "fw-14",
+   "number": 14,
+   "band": "first_words",
+   "new_words": [
+    {
+     "word": "eggs",
+     "sound_hint": "e says the short e, gg says /g/, s says /z/ here"
+    },
+    {
+     "word": "nest",
+     "sound_hint": "n says /n/, e says the short e, s and t blend"
+    },
+    {
+     "word": "she",
+     "sound_hint": "sh says /sh/, e says the long e"
+    }
+   ],
+   "sentence": "She has eggs in the nest.",
+   "source": {
+    "book": "McGuffey's Eclectic Primer, Revised Edition",
+    "gutenberg": 14642,
+    "lesson": "Lesson XI",
+    "page": "https://www.gutenberg.org/ebooks/14642",
+    "text_url": "https://www.gutenberg.org/cache/epub/14642/pg14642.txt",
+    "verified": "found word for word in the named lesson"
+   },
+   "grown_up_tip": "Sh is two letters that make one sound. Say shhh like a quiet library.",
+   "word_game": {
+    "name": "Quiet sound",
+    "steps": [
+     "Say shhh.",
+     "Ask your child to find sh in she.",
+     "Read she together."
+    ]
+   },
+   "minutes": 5
+  },
+  {
+   "id": "fw-15",
+   "number": 15,
+   "band": "first_words",
+   "new_words": [
+    {
+     "word": "pond",
+     "sound_hint": "p says /p/, o says the short o, n and d blend"
+    },
+    {
+     "word": "by",
+     "sound_hint": "b says /b/, y says the long i here"
+    },
+    {
+     "word": "Nell",
+     "sound_hint": "N is a capital letter because Nell is a name"
+    }
+   ],
+   "sentence": "Nell is by the pond.",
+   "source": {
+    "book": "McGuffey's Eclectic Primer, Revised Edition",
+    "gutenberg": 14642,
+    "lesson": "Lesson XIII",
+    "page": "https://www.gutenberg.org/ebooks/14642",
+    "text_url": "https://www.gutenberg.org/cache/epub/14642/pg14642.txt",
+    "verified": "found word for word in the named lesson"
+   },
+   "grown_up_tip": "Point to the capital N in Nell.",
+   "word_game": {
+    "name": "Name hunt",
+    "steps": [
+     "Find Nell in the sentence.",
+     "Ask which letter is the capital.",
+     "Ask your child to say a name that starts with a capital letter."
+    ]
+   },
+   "minutes": 5
+  },
+  {
+   "id": "fw-16",
+   "number": 16,
+   "band": "first_words",
+   "new_words": [
+    {
+     "word": "doll",
+     "sound_hint": "d says /d/, o says the short o, ll says /l/"
+    },
+    {
+     "word": "Sue",
+     "sound_hint": "S is a capital letter because Sue is a name"
+    }
+   ],
+   "sentence": "Sue has a doll.",
+   "source": {
+    "book": "McGuffey's Eclectic Primer, Revised Edition",
+    "gutenberg": 14642,
+    "lesson": "Lesson XVI",
+    "page": "https://www.gutenberg.org/ebooks/14642",
+    "text_url": "https://www.gutenberg.org/cache/epub/14642/pg14642.txt",
+    "verified": "found word for word in the named lesson"
+   },
+   "grown_up_tip": "Two letters can share one sound, like ll in doll.",
+   "word_game": {
+    "name": "Double letter",
+    "steps": [
+     "Find ll in doll.",
+     "Ask how many letters you see and how many sounds you hear.",
+     "Say doll together."
+    ]
+   },
+   "minutes": 5
+  },
+  {
+   "id": "fw-17",
+   "number": 17,
+   "band": "first_words",
+   "new_words": [
+    {
+     "word": "new",
+     "sound_hint": "n says /n/, ew says the long u as in few"
+    },
+    {
+     "word": "dress",
+     "sound_hint": "d and r blend, e says the short e, ss says /s/"
+    }
+   ],
+   "sentence": "It has a new dress.",
+   "source": {
+    "book": "McGuffey's Eclectic Primer, Revised Edition",
+    "gutenberg": 14642,
+    "lesson": "Lesson XVI",
+    "page": "https://www.gutenberg.org/ebooks/14642",
+    "text_url": "https://www.gutenberg.org/cache/epub/14642/pg14642.txt",
+    "verified": "found word for word in the named lesson"
+   },
+   "grown_up_tip": "Read the sentence, then ask what is new.",
+   "word_game": {
+    "name": "Question and answer",
+    "steps": [
+     "Ask: What is new?",
+     "Your child answers from the sentence: a dress.",
+     "Read the sentence once more."
+    ]
+   },
+   "minutes": 5
+  },
+  {
+   "id": "fw-18",
+   "number": 18,
+   "band": "first_words",
+   "new_words": [
+    {
+     "word": "bird",
+     "sound_hint": "b says /b/, ir says the sound in her, d says /d/"
+    },
+    {
+     "word": "tree",
+     "sound_hint": "t and r blend, ee says the long e"
+    },
+    {
+     "word": "in",
+     "sound_hint": "i says the short i, n says /n/"
+    }
+   ],
+   "sentence": "A bird is in the tree.",
+   "source": {
+    "book": "McGuffey's Eclectic Primer, Revised Edition",
+    "gutenberg": 14642,
+    "lesson": "Lesson XVII",
+    "page": "https://www.gutenberg.org/ebooks/14642",
+    "text_url": "https://www.gutenberg.org/cache/epub/14642/pg14642.txt",
+    "verified": "found word for word in the named lesson"
+   },
+   "grown_up_tip": "Ask your child to find bird and tree with a finger.",
+   "word_game": {
+    "name": "Finger find",
+    "steps": [
+     "Say bird.",
+     "Your child points to bird.",
+     "Do the same with tree."
+    ]
+   },
+   "minutes": 5
+  },
+  {
+   "id": "fw-19",
+   "number": 19,
+   "band": "first_words",
+   "new_words": [
+    {
+     "word": "pet",
+     "sound_hint": "p says /p/, e says the short e, t says /t/"
+    },
+    {
+     "word": "this",
+     "sound_hint": "th says the soft th as in this, i says the short i, s says /s/"
+    }
+   ],
+   "sentence": "This is a pet bird.",
+   "source": {
+    "book": "McGuffey's Eclectic Primer, Revised Edition",
+    "gutenberg": 14642,
+    "lesson": "Lesson XVIII",
+    "page": "https://www.gutenberg.org/ebooks/14642",
+    "text_url": "https://www.gutenberg.org/cache/epub/14642/pg14642.txt",
+    "verified": "found word for word in the named lesson"
+   },
+   "grown_up_tip": "Th can be soft, as in this, or sharp, as in thin.",
+   "word_game": {
+    "name": "Two th sounds",
+    "steps": [
+     "Say this and notice the soft th.",
+     "Say thin and notice the sharp th.",
+     "Find th in this."
+    ]
+   },
+   "minutes": 5
+  },
+  {
+   "id": "fw-20",
+   "number": 20,
+   "band": "first_words",
+   "new_words": [
+    {
+     "word": "owl",
+     "sound_hint": "ow says the sound in cow, l says /l/"
+    },
+    {
+     "word": "night",
+     "sound_hint": "n says /n/, igh says the long i, t says /t/"
+    }
+   ],
+   "sentence": "The owl can see best at night.",
+   "source": {
+    "book": "McGuffey's Eclectic Primer, Revised Edition",
+    "gutenberg": 14642,
+    "lesson": "Lesson XXI",
+    "page": "https://www.gutenberg.org/ebooks/14642",
+    "text_url": "https://www.gutenberg.org/cache/epub/14642/pg14642.txt",
+    "verified": "found word for word in the named lesson"
+   },
+   "grown_up_tip": "Night has letters you do not hear, the gh. Say the word and point to igh.",
+   "word_game": {
+    "name": "Silent letters",
+    "steps": [
+     "Say night.",
+     "Find igh in night.",
+     "Ask which letters you do not hear on their own: gh."
+    ]
+   },
+   "minutes": 5
+  },
+  {
+   "id": "fw-21",
+   "number": 21,
+   "band": "first_words",
+   "new_words": [
+    {
+     "word": "pat",
+     "sound_hint": "p says /p/, a says the short a, t says /t/"
+    },
+    {
+     "word": "now",
+     "sound_hint": "n says /n/, ow says the sound in cow"
+    },
+    {
+     "word": "Rab",
+     "sound_hint": "R is a capital letter because Rab is a name"
+    }
+   ],
+   "sentence": "Now Ann can pat Rab.",
+   "source": {
+    "book": "McGuffey's First Eclectic Reader, Revised Edition",
+    "gutenberg": 14640,
+    "lesson": "Lesson VI",
+    "page": "https://www.gutenberg.org/ebooks/14640",
+    "text_url": "https://www.gutenberg.org/cache/epub/14640/pg14640.txt",
+    "verified": "found word for word in the named lesson"
+   },
+   "grown_up_tip": "Pat and pet differ by one sound in the middle.",
+   "word_game": {
+    "name": "Middle sound",
+    "steps": [
+     "Say pat.",
+     "Say pet.",
+     "Ask which sound changed: a to e."
+    ]
+   },
+   "minutes": 5
+  },
+  {
+   "id": "fw-22",
+   "number": 22,
+   "band": "first_words",
+   "new_words": [
+    {
+     "word": "fed",
+     "sound_hint": "f says /f/, e says the short e, d says /d/"
+    },
+    {
+     "word": "hen",
+     "sound_hint": "h says /h/, e says the short e, n says /n/"
+    },
+    {
+     "word": "Ned",
+     "sound_hint": "N is a capital letter because Ned is a name"
+    }
+   ],
+   "sentence": "Ned has fed the hen.",
+   "source": {
+    "book": "McGuffey's First Eclectic Reader, Revised Edition",
+    "gutenberg": 14640,
+    "lesson": "Lesson VII",
+    "page": "https://www.gutenberg.org/ebooks/14640",
+    "text_url": "https://www.gutenberg.org/cache/epub/14640/pg14640.txt",
+    "verified": "found word for word in the named lesson"
+   },
+   "grown_up_tip": "Ned, fed and hen all have the short e.",
+   "word_game": {
+    "name": "Short e sort",
+    "steps": [
+     "Say Ned, fed and hen.",
+     "Ask your child to listen for the short e.",
+     "Find e in each word."
+    ]
+   },
+   "minutes": 5
+  },
+  {
+   "id": "fw-23",
+   "number": 23,
+   "band": "first_words",
+   "new_words": [
+    {
+     "word": "nice",
+     "sound_hint": "n says /n/, i says the long i, c says /s/, the e is silent"
+    },
+    {
+     "word": "pet",
+     "sound_hint": "p says /p/, e says the short e, t says /t/"
+    }
+   ],
+   "sentence": "Kitty has a nice pet.",
+   "source": {
+    "book": "McGuffey's First Eclectic Reader, Revised Edition",
+    "gutenberg": 14640,
+    "lesson": "Lesson XII",
+    "page": "https://www.gutenberg.org/ebooks/14640",
+    "text_url": "https://www.gutenberg.org/cache/epub/14640/pg14640.txt",
+    "verified": "found word for word in the named lesson"
+   },
+   "grown_up_tip": "In nice, the e at the end is silent and makes the i say its name.",
+   "word_game": {
+    "name": "Silent e",
+    "steps": [
+     "Say nice.",
+     "Find the e at the end.",
+     "Ask if you hear the e: no, it is silent."
+    ]
+   },
+   "minutes": 5
+  },
+  {
+   "id": "fw-24",
+   "number": 24,
+   "band": "first_words",
+   "new_words": [
+    {
+     "word": "cart",
+     "sound_hint": "c says /k/, ar says the sound in car, t says /t/"
+    },
+    {
+     "word": "goats",
+     "sound_hint": "g says /g/, oa says the long o, t says /t/, s says /s/"
+    },
+    {
+     "word": "Bess",
+     "sound_hint": "B is a capital letter because Bess is a name"
+    }
+   ],
+   "sentence": "Bess has a cart and two goats.",
+   "source": {
+    "book": "McGuffey's Eclectic Primer, Revised Edition",
+    "gutenberg": 14642,
+    "lesson": "Lesson XXXIII",
+    "page": "https://www.gutenberg.org/ebooks/14642",
+    "text_url": "https://www.gutenberg.org/cache/epub/14642/pg14642.txt",
+    "verified": "found word for word in the named lesson"
+   },
+   "grown_up_tip": "Goats ends in s because there are two.",
+   "word_game": {
+    "name": "One or two",
+    "steps": [
+     "Say goat.",
+     "Say goats.",
+     "Ask what the s at the end tells us: more than one."
+    ]
+   },
+   "minutes": 5
+  },
+  {
+   "id": "fw-25",
+   "number": 25,
+   "band": "short_sentences",
+   "new_words": [
+    {
+     "word": "kind",
+     "sound_hint": "k says /k/, i says the long i, n and d blend"
+    },
+    {
+     "word": "blind",
+     "sound_hint": "b and l blend, i says the long i, n and d blend"
+    },
+    {
+     "word": "old",
+     "sound_hint": "o says the long o, l and d blend"
+    }
+   ],
+   "sentence": "She is kind to the old blind man.",
+   "source": {
+    "book": "McGuffey's Eclectic Primer, Revised Edition",
+    "gutenberg": 14642,
+    "lesson": "Lesson XIV",
+    "page": "https://www.gutenberg.org/ebooks/14642",
+    "text_url": "https://www.gutenberg.org/cache/epub/14642/pg14642.txt",
+    "verified": "found word for word in the named lesson"
+   },
+   "grown_up_tip": "Kind and blind rhyme. Talk for a moment about being kind.",
+   "word_game": {
+    "name": "Rhyme pair",
+    "steps": [
+     "Say kind.",
+     "Ask your child to find the word that rhymes with it.",
+     "Check it: blind."
+    ]
+   },
+   "minutes": 5
+  },
+  {
+   "id": "fw-26",
+   "number": 26,
+   "band": "short_sentences",
+   "new_words": [
+    {
+     "word": "rob",
+     "sound_hint": "r says /r/, o says the short o, b says /b/"
+    },
+    {
+     "word": "nest",
+     "sound_hint": "n says /n/, e says the short e, s and t blend"
+    },
+    {
+     "word": "not",
+     "sound_hint": "n says /n/, o says the short o, t says /t/"
+    }
+   ],
+   "sentence": "Do not rob the nest.",
+   "source": {
+    "book": "McGuffey's Eclectic Primer, Revised Edition",
+    "gutenberg": 14642,
+    "lesson": "Lesson XVII",
+    "page": "https://www.gutenberg.org/ebooks/14642",
+    "text_url": "https://www.gutenberg.org/cache/epub/14642/pg14642.txt",
+    "verified": "found word for word in the named lesson"
+   },
+   "grown_up_tip": "This sentence tells us to leave a bird's nest alone.",
+   "word_game": {
+    "name": "Rhyming words",
+    "steps": [
+     "Say not.",
+     "Ask your child for a word that rhymes with not, like hot or pot.",
+     "Read the sentence together."
+    ]
+   },
+   "minutes": 5
+  },
+  {
+   "id": "fw-27",
+   "number": 27,
+   "band": "short_sentences",
+   "new_words": [
+    {
+     "word": "cows",
+     "sound_hint": "c says /k/, ow says the sound in cow, s says /z/ here"
+    },
+    {
+     "word": "shade",
+     "sound_hint": "sh says /sh/, a says the long a, the e is silent"
+    },
+    {
+     "word": "tree",
+     "sound_hint": "t and r blend, ee says the long e"
+    }
+   ],
+   "sentence": "The cows are in the shade of the big tree.",
+   "source": {
+    "book": "McGuffey's Eclectic Primer, Revised Edition",
+    "gutenberg": 14642,
+    "lesson": "Lesson XXII",
+    "page": "https://www.gutenberg.org/ebooks/14642",
+    "text_url": "https://www.gutenberg.org/cache/epub/14642/pg14642.txt",
+    "verified": "found word for word in the named lesson"
+   },
+   "grown_up_tip": "Ask where the cows are.",
+   "word_game": {
+    "name": "Where question",
+    "steps": [
+     "Ask: Where are the cows?",
+     "Your child answers from the sentence: in the shade of the big tree.",
+     "Read it again together."
+    ]
+   },
+   "minutes": 5
+  },
+  {
+   "id": "fw-28",
+   "number": 28,
+   "band": "short_sentences",
+   "new_words": [
+    {
+     "word": "May",
+     "sound_hint": "M is a capital letter because May is a month; ay says the long a"
+    },
+    {
+     "word": "air",
+     "sound_hint": "air says the sound in hair"
+    },
+    {
+     "word": "cool",
+     "sound_hint": "c says /k/, oo says the sound in moon, l says /l/"
+    }
+   ],
+   "sentence": "It is May, and the air is cool.",
+   "source": {
+    "book": "McGuffey's Eclectic Primer, Revised Edition",
+    "gutenberg": 14642,
+    "lesson": "Lesson XXXII",
+    "page": "https://www.gutenberg.org/ebooks/14642",
+    "text_url": "https://www.gutenberg.org/cache/epub/14642/pg14642.txt",
+    "verified": "found word for word in the named lesson"
+   },
+   "grown_up_tip": "Months of the year start with a capital letter.",
+   "word_game": {
+    "name": "Month capital",
+    "steps": [
+     "Find May.",
+     "Ask why M is a capital.",
+     "Name another month that starts with a capital letter."
+    ]
+   },
+   "minutes": 5
+  },
+  {
+   "id": "fw-29",
+   "number": 29,
+   "band": "short_sentences",
+   "new_words": [
+    {
+     "word": "touch",
+     "sound_hint": "t says /t/, ou says the short u here, ch says /ch/"
+    },
+    {
+     "word": "must",
+     "sound_hint": "m says /m/, u says the short u, s and t blend"
+    },
+    {
+     "word": "look",
+     "sound_hint": "l says /l/, oo says the short oo as in book, k says /k/"
+    }
+   ],
+   "sentence": "We must not touch the nest, but we may look at it",
+   "source": {
+    "book": "McGuffey's First Eclectic Reader, Revised Edition",
+    "gutenberg": 14640,
+    "lesson": "Lesson XV",
+    "page": "https://www.gutenberg.org/ebooks/14640",
+    "text_url": "https://www.gutenberg.org/cache/epub/14640/pg14640.txt",
+    "verified": "found word for word in the named lesson"
+   },
+   "grown_up_tip": "The book prints this sentence without a period at the end. Read it as it is printed, and pause at the end.",
+   "word_game": {
+    "name": "Look, don't touch",
+    "steps": [
+     "Ask what we must not do: touch the nest.",
+     "Ask what we may do: look at it.",
+     "Read the sentence together."
+    ]
+   },
+   "minutes": 5
+  },
+  {
+   "id": "fw-30",
+   "number": 30,
+   "band": "short_sentences",
+   "new_words": [
+    {
+     "word": "cow",
+     "sound_hint": "c says /k/, ow says the sound in cow"
+    },
+    {
+     "word": "milk",
+     "sound_hint": "m says /m/, i says the short i, l and k blend"
+    },
+    {
+     "word": "sweet",
+     "sound_hint": "s and w blend, ee says the long e, t says /t/"
+    }
+   ],
+   "sentence": "The dear old cow gives us sweet milk to drink.",
+   "source": {
+    "book": "McGuffey's First Eclectic Reader, Revised Edition",
+    "gutenberg": 14640,
+    "lesson": "Lesson XIX",
+    "page": "https://www.gutenberg.org/ebooks/14640",
+    "text_url": "https://www.gutenberg.org/cache/epub/14640/pg14640.txt",
+    "verified": "found word for word in the named lesson"
+   },
+   "grown_up_tip": "Sweet has ee in the middle. Point to it.",
+   "word_game": {
+    "name": "Find ee",
+    "steps": [
+     "Find ee in sweet.",
+     "Say the long e sound.",
+     "Think of another word with ee, like tree or see."
+    ]
+   },
+   "minutes": 5
+  },
+  {
+   "id": "fw-31",
+   "number": 31,
+   "band": "short_sentences",
+   "new_words": [
+    {
+     "word": "pretty",
+     "sound_hint": "p and r blend, e says the short i here, tt says /t/, y says the long e at the end"
+    },
+    {
+     "word": "ball",
+     "sound_hint": "b says /b/, a says the aw sound here, ll says /l/"
+    }
+   ],
+   "sentence": "O Fanny, what a pretty ball!",
+   "source": {
+    "book": "McGuffey's First Eclectic Reader, Revised Edition",
+    "gutenberg": 14640,
+    "lesson": "Lesson XXI",
+    "page": "https://www.gutenberg.org/ebooks/14640",
+    "text_url": "https://www.gutenberg.org/cache/epub/14640/pg14640.txt",
+    "verified": "found word for word in the named lesson"
+   },
+   "grown_up_tip": "The sentence ends with an exclamation mark. Read it with a happy voice.",
+   "word_game": {
+    "name": "Happy voice",
+    "steps": [
+     "Find the exclamation mark.",
+     "Read the sentence with a happy voice.",
+     "Let your child read it the same way."
+    ]
+   },
+   "minutes": 5
+  },
+  {
+   "id": "fw-32",
+   "number": 32,
+   "band": "short_sentences",
+   "new_words": [
+    {
+     "word": "shade",
+     "sound_hint": "sh says /sh/, a says the long a, the e is silent"
+    },
+    {
+     "word": "singing",
+     "sound_hint": "s says /s/, i says the short i, ng says /ng/, and the ending ing"
+    },
+    {
+     "word": "trees",
+     "sound_hint": "t and r blend, ee says the long e, s says /z/ here"
+    }
+   ],
+   "sentence": "They sit in the shade of the trees, and Lucy is singing.",
+   "source": {
+    "book": "McGuffey's First Eclectic Reader, Revised Edition",
+    "gutenberg": 14640,
+    "lesson": "Lesson XXXII",
+    "page": "https://www.gutenberg.org/ebooks/14640",
+    "text_url": "https://www.gutenberg.org/cache/epub/14640/pg14640.txt",
+    "verified": "found word for word in the named lesson"
+   },
+   "grown_up_tip": "Singing ends in ing. Listen for it.",
+   "word_game": {
+    "name": "Ing ending",
+    "steps": [
+     "Say sing.",
+     "Say singing.",
+     "Ask your child to add ing to play: playing."
+    ]
+   },
+   "minutes": 5
+  },
+  {
+   "id": "fw-33",
+   "number": 33,
+   "band": "short_sentences",
+   "new_words": [
+    {
+     "word": "sun",
+     "sound_hint": "s says /s/, u says the short u, n says /n/"
+    },
+    {
+     "word": "shines",
+     "sound_hint": "sh says /sh/, i says the long i, n says /n/, the e is silent, s says /z/ here"
+    },
+    {
+     "word": "bright",
+     "sound_hint": "b and r blend, igh says the long i, t says /t/"
+    }
+   ],
+   "sentence": "The sun shines bright.",
+   "source": {
+    "book": "McGuffey's First Eclectic Reader, Revised Edition",
+    "gutenberg": 14640,
+    "lesson": "Lesson XXIX",
+    "page": "https://www.gutenberg.org/ebooks/14640",
+    "text_url": "https://www.gutenberg.org/cache/epub/14640/pg14640.txt",
+    "verified": "found word for word in the named lesson"
+   },
+   "grown_up_tip": "Shines and bright both have the long i.",
+   "word_game": {
+    "name": "Long i hunt",
+    "steps": [
+     "Find the long i in shines.",
+     "Find igh in bright.",
+     "Say both words."
+    ]
+   },
+   "minutes": 5
+  },
+  {
+   "id": "fw-34",
+   "number": 34,
+   "band": "short_sentences",
+   "new_words": [
+    {
+     "word": "boat",
+     "sound_hint": "b says /b/, oa says the long o, t says /t/"
+    },
+    {
+     "word": "Frank",
+     "sound_hint": "F is a capital letter because Frank is a name; nk says /ngk/"
+    }
+   ],
+   "sentence": "Frank has a pretty boat.",
+   "source": {
+    "book": "McGuffey's First Eclectic Reader, Revised Edition",
+    "gutenberg": 14640,
+    "lesson": "Lesson XXXVI",
+    "page": "https://www.gutenberg.org/ebooks/14640",
+    "text_url": "https://www.gutenberg.org/cache/epub/14640/pg14640.txt",
+    "verified": "found word for word in the named lesson"
+   },
+   "grown_up_tip": "Oa in boat says the long o.",
+   "word_game": {
+    "name": "Oa sound",
+    "steps": [
+     "Find oa in boat.",
+     "Say the long o.",
+     "Think of another word with oa, like goat."
+    ]
+   },
+   "minutes": 5
+  },
+  {
+   "id": "fw-35",
+   "number": 35,
+   "band": "short_sentences",
+   "new_words": [
+    {
+     "word": "grandma",
+     "sound_hint": "a compound word: grand and ma"
+    },
+    {
+     "word": "dear",
+     "sound_hint": "d says /d/, ear says the sound in ear"
+    },
+    {
+     "word": "easy-chair",
+     "sound_hint": "a compound word with a hyphen: easy and chair"
+    }
+   ],
+   "sentence": "See my dear, old grandma in her easy-chair!",
+   "source": {
+    "book": "McGuffey's First Eclectic Reader, Revised Edition",
+    "gutenberg": 14640,
+    "lesson": "Lesson XXXIX",
+    "page": "https://www.gutenberg.org/ebooks/14640",
+    "text_url": "https://www.gutenberg.org/cache/epub/14640/pg14640.txt",
+    "verified": "found word for word in the named lesson"
+   },
+   "grown_up_tip": "Grandma and easy-chair are made of two smaller words.",
+   "word_game": {
+    "name": "Word parts",
+    "steps": [
+     "Split grandma into grand and ma.",
+     "Split easy-chair into easy and chair.",
+     "Read the sentence together."
+    ]
+   },
+   "minutes": 5
+  },
+  {
+   "id": "fw-36",
+   "number": 36,
+   "band": "short_sentences",
+   "new_words": [
+    {
+     "word": "bread",
+     "sound_hint": "b and r blend, ea says the short e here, d says /d/"
+    },
+    {
+     "word": "grass",
+     "sound_hint": "g and r blend, a says the short a, ss says /s/"
+    },
+    {
+     "word": "eat",
+     "sound_hint": "ea says the long e here, t says /t/"
+    }
+   ],
+   "sentence": "He gives them bread and grass to eat.",
+   "source": {
+    "book": "McGuffey's First Eclectic Reader, Revised Edition",
+    "gutenberg": 14640,
+    "lesson": "Lesson LIV",
+    "page": "https://www.gutenberg.org/ebooks/14640",
+    "text_url": "https://www.gutenberg.org/cache/epub/14640/pg14640.txt",
+    "verified": "found word for word in the named lesson"
+   },
+   "grown_up_tip": "Ea can say the short e, as in bread, or the long e, as in eat.",
+   "word_game": {
+    "name": "Two ea sounds",
+    "steps": [
+     "Say bread and listen to ea.",
+     "Say eat and listen to ea.",
+     "Ask if they sound the same: no."
+    ]
+   },
+   "minutes": 5
+  }
+ ]
+}

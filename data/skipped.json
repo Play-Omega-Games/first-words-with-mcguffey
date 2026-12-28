@@ -1,0 +1,235 @@
+{
+ "skipped": [
+  {
+   "book": "McGuffey's Eclectic Primer, Revised Edition",
+   "gutenberg": 14642,
+   "lesson": "Lesson II",
+   "text": "The rat ran at Ann.",
+   "reason": "An animal runs at a child; too rough for a short first lesson."
+  },
+  {
+   "book": "McGuffey's Eclectic Primer, Revised Edition",
+   "gutenberg": 14642,
+   "lesson": "Lesson V",
+   "text": "A rat ran at Nat.",
+   "reason": "An animal runs at a child."
+  },
+  {
+   "book": "McGuffey's Eclectic Primer, Revised Edition",
+   "gutenberg": 14642,
+   "lesson": "Lesson VI",
+   "text": "Rab ran at a cat.",
+   "reason": "Chasing that reads as an attack."
+  },
+  {
+   "book": "McGuffey's Eclectic Primer, Revised Edition",
+   "gutenberg": 14642,
+   "lesson": "Lesson VII",
+   "text": "Rab ran at the frog.",
+   "reason": "Chasing that reads as an attack."
+  },
+  {
+   "book": "McGuffey's Eclectic Primer, Revised Edition",
+   "gutenberg": 14642,
+   "lesson": "Lesson IX",
+   "text": "The dog ran at the nag, and the nag ran.",
+   "reason": "Chasing that reads as an attack."
+  },
+  {
+   "book": "McGuffey's Eclectic Primer, Revised Edition",
+   "gutenberg": 14642,
+   "lesson": "Lesson X",
+   "text": "A dog ran at the man.",
+   "reason": "Chasing that reads as an attack."
+  },
+  {
+   "book": "McGuffey's Eclectic Primer, Revised Edition",
+   "gutenberg": 14642,
+   "lesson": "Lesson XI",
+   "text": "A cat sees the nest, and can get the eggs.",
+   "reason": "An animal about to take eggs from a nest."
+  },
+  {
+   "book": "McGuffey's Eclectic Primer, Revised Edition",
+   "gutenberg": 14642,
+   "lesson": "Lesson XII",
+   "text": "Can this old fox catch the hen?",
+   "reason": "A fox hunting a hen."
+  },
+  {
+   "book": "McGuffey's Eclectic Primer, Revised Edition",
+   "gutenberg": 14642,
+   "lesson": "Lesson XII",
+   "text": "Run, Rab, and catch the fox.",
+   "reason": "Chasing an animal."
+  },
+  {
+   "book": "McGuffey's Eclectic Primer, Revised Edition",
+   "gutenberg": 14642,
+   "lesson": "Lesson XIX",
+   "text": "Tom is too fat to run fast.",
+   "reason": "Teasing a child about his body."
+  },
+  {
+   "book": "McGuffey's Eclectic Primer, Revised Edition",
+   "gutenberg": 14642,
+   "lesson": "Lesson XXIV",
+   "text": "If the boat can not get to them, they will drown.",
+   "reason": "Danger of drowning."
+  },
+  {
+   "book": "McGuffey's Eclectic Primer, Revised Edition",
+   "gutenberg": 14642,
+   "lesson": "Lesson XXV",
+   "text": "They will not let them drown.",
+   "reason": "Danger of drowning."
+  },
+  {
+   "book": "McGuffey's Eclectic Primer, Revised Edition",
+   "gutenberg": 14642,
+   "lesson": "Lesson XXVI",
+   "text": "But he is a brave boy, and will not cry.",
+   "reason": "Dated idea that a brave child must not cry."
+  },
+  {
+   "book": "McGuffey's Eclectic Primer, Revised Edition",
+   "gutenberg": 14642,
+   "lesson": "Lesson XXIX",
+   "text": "I will not try to catch them, for I should fall and be hurt.",
+   "reason": "A fall and a hurt."
+  },
+  {
+   "book": "McGuffey's Eclectic Primer, Revised Edition",
+   "gutenberg": 14642,
+   "lesson": "Lesson XXXIV",
+   "text": "This house is on fire.",
+   "reason": "A house fire."
+  },
+  {
+   "book": "McGuffey's Eclectic Primer, Revised Edition",
+   "gutenberg": 14642,
+   "lesson": "Lesson XXXVII",
+   "text": "A good child likes to go to school.",
+   "reason": "A moral label on children; left out of a short reading lesson."
+  },
+  {
+   "book": "McGuffey's Eclectic Primer, Revised Edition",
+   "gutenberg": 14642,
+   "lesson": "Lesson XXXVIII",
+   "text": "Yes; but I should not like to kill it.",
+   "reason": "Killing a bird."
+  },
+  {
+   "book": "McGuffey's Eclectic Primer, Revised Edition",
+   "gutenberg": 14642,
+   "lesson": "Lesson XL",
+   "text": "I saw him try to kill a quail with a stone.",
+   "reason": "Trying to kill a bird, and a child called not good."
+  },
+  {
+   "book": "McGuffey's Eclectic Primer, Revised Edition",
+   "gutenberg": 14642,
+   "lesson": "Lesson XL",
+   "text": "Ned is not a good boy. I do not think he likes to go to school or to church.",
+   "reason": "A child labeled not good, with church named."
+  },
+  {
+   "book": "McGuffey's Eclectic Primer, Revised Edition",
+   "gutenberg": 14642,
+   "lesson": "Lesson XLII",
+   "text": "I had two more; but an old wolf took them one night.",
+   "reason": "A wolf taking lambs."
+  },
+  {
+   "book": "McGuffey's Eclectic Primer, Revised Edition",
+   "gutenberg": 14642,
+   "lesson": "Lesson XLIII",
+   "text": "They have put a tall hat on his head, and an old pipe in his mouth.",
+   "reason": "A pipe, dated for a short kids lesson."
+  },
+  {
+   "book": "McGuffey's Eclectic Primer, Revised Edition",
+   "gutenberg": 14642,
+   "lesson": "Lesson XLVI",
+   "text": "Work while you work,",
+   "reason": "A lesson that is only a moral verse; not used."
+  },
+  {
+   "book": "McGuffey's Eclectic Primer, Revised Edition",
+   "gutenberg": 14642,
+   "lesson": "Lesson LI",
+   "text": "It was God, my child.",
+   "reason": "Religious teaching that would be odd in a short reading lesson."
+  },
+  {
+   "book": "McGuffey's Eclectic Primer, Revised Edition",
+   "gutenberg": 14642,
+   "lesson": "Lesson LII",
+   "text": "Think the Lord is nigh",
+   "reason": "Religious verse."
+  },
+  {
+   "book": "McGuffey's First Eclectic Reader, Revised Edition",
+   "gutenberg": 14640,
+   "lesson": "Lesson XI",
+   "text": "Now, Ben, hand me the whip.",
+   "reason": "A whip."
+  },
+  {
+   "book": "McGuffey's First Eclectic Reader, Revised Edition",
+   "gutenberg": 14640,
+   "lesson": "Lesson XXXI",
+   "text": "Rose went under, but she did not drown.",
+   "reason": "Dolls in the water and drowning."
+  },
+  {
+   "book": "McGuffey's First Eclectic Reader, Revised Edition",
+   "gutenberg": 14640,
+   "lesson": "Lesson XLI",
+   "text": "It is not best to whip them.",
+   "reason": "Whipping horses."
+  },
+  {
+   "book": "McGuffey's First Eclectic Reader, Revised Edition",
+   "gutenberg": 14640,
+   "lesson": "Lesson XLV",
+   "text": "I think she knew the cat would not like that, and she did it to tease her.",
+   "reason": "Teasing an animal."
+  },
+  {
+   "book": "McGuffey's First Eclectic Reader, Revised Edition",
+   "gutenberg": 14640,
+   "lesson": "Lesson LII",
+   "text": "No, I can not say I am sorry she got it; but I do not like to see even a rat suffer pain.",
+   "reason": "An animal in pain."
+  },
+  {
+   "book": "McGuffey's First Eclectic Reader, Revised Edition",
+   "gutenberg": 14640,
+   "lesson": "Lesson LVI",
+   "text": "The mother bird has her bill and her claws to work with, but she would not know how to make the nest if God did not teach her.",
+   "reason": "Religious teaching."
+  },
+  {
+   "book": "McGuffey's First Eclectic Reader, Revised Edition",
+   "gutenberg": 14640,
+   "lesson": "Lesson LVIII",
+   "text": "Think the Lord is nigh.",
+   "reason": "Religious verse."
+  },
+  {
+   "book": "McGuffey's First Eclectic Reader, Revised Edition",
+   "gutenberg": 14640,
+   "lesson": "Lesson LIX",
+   "text": "Frank was a poor, little, lame boy. His father and mother were dead.",
+   "reason": "A sad story about a child's parents; too heavy for a short lesson."
+  },
+  {
+   "book": "McGuffey's First Eclectic Reader, Revised Edition",
+   "gutenberg": 14640,
+   "lesson": "Lesson LXIII",
+   "text": "Your parents are very kind to send you to school.",
+   "reason": "A closing lesson about school; not used."
+  }
+ ]
+}
