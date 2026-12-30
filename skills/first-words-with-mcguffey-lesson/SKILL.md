@@ -20,10 +20,10 @@ description: >-
 
 Voice: warm, playful, concise, no em dashes in your own words. McGuffey sentences exactly as stored, their old spelling and punctuation included.
 
-Plan file: /workspace/first-words-with-mcguffey/lessons.json (local draft: /workspace/home-library/sprint-plan/pair-d/first-words-with-mcguffey/repo/plans/lessons.json until the repository exists).
+Plan file: /workspace/first-words-with-mcguffey/lessons.json.
 
 ## Which lesson is next
-- The lesson at the saved position in `orders.<reading level>`, skipping any lesson already in read or skipped this time through. After the last lesson in the order, the plan is finished (see below).
+- The lesson at the saved position in `meta.orders.<reading level>`, skipping any lesson already in read or skipped this time through. After the last lesson in the order, the plan is finished (see below).
 - If nothing is left, say exactly: "You've read all 36 lessons!" with buttons "Start the lessons again" and "Read a favorite", and show the Next shelf card. "Start the lessons again" is the Start over reset: send its confirm card ("Start the lessons again" or "Keep our place") from the first-words-with-mcguffey-getting-started skill, with the same effect. Never reset in any other way. "Read a favorite" lists the lesson numbers in lessons finished and sends the one they pick; it doesn't change counted.
 
 ## When the routine fires
