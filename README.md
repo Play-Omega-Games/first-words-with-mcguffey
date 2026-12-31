@@ -2,10 +2,8 @@
 
 Part of the Omega Home Library, Little Shelf (ages 4 to 7), by Omega Games. A Grok Bot template that gives a grown-up a five-minute read-together lesson a few days a week: two or three new words, one tiny sentence from McGuffey's primers to read aloud together, and a short word game, plus a Family Word Wall Page.
 
-Local draft for Pair D. Not published.
-
 ## What the bot loads
-- `plans/lessons.json`: the 36-lesson plan. Planned raw URL, once the repository exists and John approves it: https://raw.githubusercontent.com/Play-Omega-Games/first-words-with-mcguffey/main/plans/lessons.json
+- `plans/lessons.json`: the 36-lesson plan. Raw URL: https://raw.githubusercontent.com/Play-Omega-Games/first-words-with-mcguffey/main/plans/lessons.json
 
 ## The plan
 - 36 lessons in three bands of 12: Letters, First words, Short sentences.
